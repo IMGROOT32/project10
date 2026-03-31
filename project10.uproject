@@ -13,12 +13,7 @@
 				"AIModule",
 				"UMG"
 			]
-		},
- {
-    "Name": "AespaSynkLog",
-    "Type": "Runtime",
-    "LoadingPhase": "PreDefault"
-  }
+		}
 	],
 	"Plugins": [
 		{
@@ -34,6 +29,10 @@
 		},
 		{
 			"Name": "GameplayStateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "AespaSynkLog",
 			"Enabled": true
 		}
 	]
